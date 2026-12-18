@@ -330,6 +330,10 @@ body {
     box-sizing: border-box;
 }
 
+.project-card:hover .project-preview {
+    border-color: rgb(0, 157, 255);
+}
+
 .certificate-preview {
     position: relative;
     overflow: hidden;
