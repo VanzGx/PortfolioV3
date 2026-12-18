@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Rizky, frontend developer">
+    <link rel="stylesheet" href="CSS/style.css">
+    <title>Rizky | Portfolio</title>
+</head>
+<body>
+    <header class="header">
+        <a href="#" class="logo"><span>Rizky</span></a>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#certificates">Certificates</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button class="visit-btn" type="button" onclick="location.href='#contact'">Visit Github</button>
+        <button class="menu-icon" type="button" aria-label="Toggle navigation" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
+    </header>
+
+    <main>
+        <section class="hero" id="about">
+            <div class="profile-image">
+                <div class="profile-placeholder" aria-label="Rizky profile">
+                    <img src="asset/img/Placeholder.jpg" alt="Rizky profile picture">
+                </div>
+            </div>
+            <div class="hero-content">
+                <p class="eyebrow">Hi, I'm</p>
+                <h1>Rizky</h1>
+                <p class="role">Anak magang</p>
+                <div class="hero-actions">
+                    <a class="btn btn-outline" href="#projects">View Projects</a>
+                    <a class="btn btn-gradient" href="#contact">Contact Me</a>
+                </div>
+                <div class="social-links" aria-label="Social media">
+                    <a href="https://github.com/" target="_blank" rel="noopener noreferrer" aria-label="GitHub">GH</a>
+                    <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">in</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="experience">
+            <p class="section-label">Explore My</p>
+            <h2>Skills</h2>
+            <div class="experience-grid">
+                <article class="experience-card">
+                    <h3>Frontend Development</h3>
+                    <ul>
+                        <li><strong>HTML</strong><span>sedang di pelajari</span></li>
+                        <li><strong>CSS</strong><span>sedang di pelajari</span></li>
+                        <li><strong>JavaScript</strong><span>sedang di pelajari</span></li>
+                    </ul>
+                </article>
+                <article class="experience-card">
+                    <h3>Tools &amp; Workflow</h3>
+                    <ul>
+                        <li><strong>Git</strong><span>sedang di pelajari</span></li>
+                        <li><strong>VS Code</strong><span>sedang di pelajari</span></li>
+                        <li><strong>Figma</strong><span>sedang di pelajari</span></li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        <section class="section" id="certificates">
+            <p class="section-label">My Achievements</p>
+            <h2>Certificates</h2>
+            <div class="project-grid">
+                <article class="project-card">
+                    <div class="project-preview certificate-preview certificate-one"><span>
+                        <img src="asset/img/Cert1.jpg" alt="Certificate 01">
+                    </span></div>
+                    <h3>Hour of Code. AI</h3>
+                </article>
+                <article class="project-card">
+                    <div class="project-preview certificate-preview certificate-two"><span>
+                        <img src="asset/img/Cert2.jpg" alt="Certificate 02">
+                    </span></div>
+                    <h3>Hour of Code</h3>
+                </article>
+                <article class="project-card">
+                    <div class="project-preview certificate-preview certificate-three"><span>
+                        <img src="asset/img/RevoU.png" alt="Certificate 03">
+                    </span></div>
+                    <h3> Coding Camp. RevoU</h3>
+                </article>
+            </div>
+        </section>
+
+        <section class="section" id="projects">
+            <p class="section-label">Browse My Recent</p>
+            <h2>Projects</h2>
+            <div class="project-grid">
+                <article class="project-card">
+                    <div class="project-preview preview-one"><span>
+                        <img src="asset/img/Portfolio.png" alt="Portfolio Website Preview">
+                    </span></div>
+                    <h3>Portfolio Website</h3>
+                    <p>Responsive personal portfolio built with HTML and CSS.</p>
+                    <div class="project-actions">
+                        <a class="btn btn-outline" href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a>
+                        <a class="btn btn-gradient" href="#contact">Live Demo</a>
+                    </div>
+                </article>
+                <article class="project-card">
+                    <div class="project-preview preview-two"><span>
+                        <img src="asset/img/Todo.png" alt="Todo Dashboard Preview">
+                    </span></div>
+                    <h3>Todo Dashboard</h3>
+                    <p>Interactive task dashboard with organized project data.</p>
+                    <div class="project-actions">
+                        <a class="btn btn-outline" href="https://vanzgx.github.io/Repositori_Todo_List/" target="_blank" rel="noopener noreferrer">GitHub</a>
+                        <a class="btn btn-gradient" href="#contact">Live Demo</a>
+                    </div>
+                </article>
+                <article class="project-card">
+                    <div class="project-preview preview-three"><span>
+                        <img src="asset/img/Screenshot 2026-12-18 172633.png" alt="Web Game Preview">
+                    </span></div>
+                    <h3>Web Game</h3>
+                    <p>A small browser game with JavaScript interactions.</p>
+                    <div class="project-actions">
+                        <a class="btn btn-outline" href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a>
+                        <a class="btn btn-gradient" href="#contact">Live Demo</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="section contact" id="contact">
+            <p class="section-label">Get in Touch</p>
+            <h2>Contact Me</h2>
+            <div class="contact-box">
+                <a href="mailto:m.rizky30458@gmail.com">m.rizky30458@gmail.com</a>
+                <p>credit to youtube channel @How to Web Dev</p>
+                <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            </div>
+        </section>
+    </main>
+    <script src="JS/script.js"></script>
+</body>
+</html>
